@@ -46,6 +46,7 @@ export function SharedView({ code, onSaveCopy, onMakeOwn }: SharedViewProps) {
 
   return (
     <div className="shared-view">
+      <style>{`.shared-view .tier-items:empty::before { content: none; }`}</style>
       <header className="shared-bar">
         <a className="brand-mini" href="#/" aria-label="Rank It home">
           RANK <em>IT</em>
