@@ -3,6 +3,9 @@
 Rank It is a mobile-first tier list maker that looks like a sticker and cut-out sheet on a print table.
 It is a standalone web app and an installable PWA. There is no backend and no account: lists, tiers, items and compressed photos live in the browser's `localStorage` on the device.
 
+- **Live app:** https://rank-it-sigma.vercel.app/
+- **Source:** https://github.com/Hrishaan1/rank-it
+
 ## What it does
 
 - **Tier lists**: create as many lists as you like. Each starts with S, A, B, C and D rows.
@@ -80,4 +83,4 @@ node scripts/make-icons.mjs
 
 ## Deploy
 
-The repo is set up for Vercel: framework Vite, build command `npm run build`, output `dist` (`vercel.json` also sends `Cache-Control: no-cache` for `/sw.js`).
+The repo is set up for Vercel: framework Vite, build command `npm run build`, output `dist` (`vercel.json` also sends `Cache-Control: no-cache` for `/sw.js`). Production deploys from the `main` branch of the GitHub repo and is served at https://rank-it-sigma.vercel.app/ (the `*.vercel.app` deployment and branch URLs need a Vercel login; the production alias is public).
